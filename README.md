@@ -50,9 +50,11 @@ This project aims to transform raw hospital emergency room data into meaningful 
 ---
 
 ## 🎥 Dashboard Walkthrough
-Watch the project video for a complete explanation and dashboard demonstration.
+Watch the project video for a complete explanation and dashboard demonstration
+Which is available in my linkedin profile.
 
 ---
 
 ## 📷 Dashboard Preview
 > Interactive Hospital Emergency Room Analytics Dashboard
+-Hospital Dashboard Final.png
